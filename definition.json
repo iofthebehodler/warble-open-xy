@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "id": "warble",
+  "name": "WARBLE",
+  "parameters": [
+    {
+      "id": "wow",
+      "label": "Wow",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "flutter",
+      "label": "Flutter",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "drift",
+      "label": "Drift",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "mix",
+      "label": "Mix",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "wow_rate",
+      "label": "Wow rate",
+      "default": 0.3220338983050847,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0.1,
+        "maximum": 6
+      },
+      "display": "ratio",
+      "control": 0
+    },
+    {
+      "id": "flut_rate",
+      "label": "Flut Hz",
+      "default": 0.7435897435897436,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 1,
+        "maximum": 40
+      },
+      "display": "ratio",
+      "control": 1
+    },
+    {
+      "id": "surge",
+      "label": "Surge",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent",
+      "control": 2
+    },
+    {
+      "id": "stereo",
+      "label": "Stereo",
+      "default": 0.5,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent",
+      "control": 3
+    }
+  ],
+  "press": "page",
+  "presets": {},
+  "resources": {
+    "bufferBytes": 262144,
+    "tailFrames": 32768,
+    "display": {
+      "stateBytes": 520,
+      "stateAlignment": 4,
+      "paths": 2,
+      "points": 128,
+      "nodes": 2,
+      "texts": 0,
+      "palette": 0,
+      "affine": 1,
+      "openPaths": 3,
+      "audioTransport": 1,
+      "audioWords": 129,
+      "audioMode": 0
+    }
+  }
+}

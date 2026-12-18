@@ -1,0 +1,19 @@
+# Generated outputs belong outside the machine repository.
+__pycache__/
+.venv/
+node_modules/
+*.pyc
+*.o
+*.exe
+*.wasm
+*.ldr
+*.tfw
+.DS_Store
+
+# Never publish proprietary stock firmware or generated packages.
+local/
+build/
+builds/
+stock-*/
+*.pack
+*.zip

@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "sdk": "1.27",
+  "kind": "effect",
+  "description": "Wow and flutter pitch modulation with separate drift, stereo movement and real-time pitch scope.",
+  "dryLevel": 0
+}
